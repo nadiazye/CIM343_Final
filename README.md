@@ -50,7 +50,7 @@ The live app runs on Render's free tier. If it has been idle, the first page loa
 | **Storytelling** | Landing page example, pantry stats row, plain-language match labels such as "Ready to cook" and "Need 2 more" |
 | **Innovation** | Expiring-ingredient tracking, "I cooked this" log, staples treated as always owned |
 | **Originality** | Starts from your pantry instead of from a recipe search |
-| **Demo and explanation** | [zoom.mp4](zoom.mp4) |
+| **Demo and explanation** | [Pantry Match Walkthrough](pantrymatchwalkthru.mp4) |
 
 ---
 
