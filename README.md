@@ -19,7 +19,6 @@ My project is the app named, Pantry Match, it is a web app where you enter the i
 |---|---|
 | Live app (Render) | **https://pantry-match.onrender.com/** |
 | Demo video | [zoom.mp4](zoom.mp4) |
-| Wireframes and user flow | [docs/wireframes-and-user-flow.md](docs/wireframes-and-user-flow.md) |
 | Demo login | `demo@pantrymatch.app` / `demo1234` |
 
 The live app runs on Render's free tier. If it has been idle, the first page load can take 30 to 60 seconds while the server wakes up.
@@ -44,7 +43,6 @@ The live app runs on Render's free tier. If it has been idle, the first page loa
 | Rubric item | Where to find it |
 |---|---|
 | **Interface design:** layout, visuals, responsive, semantic HTML | `views/layouts/main.handlebars` (semantic `header`, `nav`, `main`, `footer`, skip link), `public/style.css` (responsive grid, dark mode support) |
-| **Wireframes and user flow** | `docs/wireframes-and-user-flow.md` |
 | **Express basics:** routes, middleware, server | `server.js` (sessions, body parsing, static files, auth guard, 404 and 500 handlers) |
 | **Deployment on Render** | `render.yaml`, live URL above |
 | **Database integration** | `db.js` (SQLite, 8 tables, seed data, ranking query) |
@@ -83,8 +81,6 @@ CIM343_Final/
 │   ├── recipe.handlebars      Single recipe page
 │   ├── shopping.handlebars    Shopping list
 │   └── error.handlebars       404 and 500 pages
-└── docs/
-    └── wireframes-and-user-flow.md
 ```
 
 ---
