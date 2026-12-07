@@ -18,7 +18,7 @@ My project is the app named, Pantry Match, it is a web app where you enter the i
 | What | Where |
 |---|---|
 | Live app (Render) | **https://pantry-match.onrender.com/** |
-| Demo video | [zoom.mp4](zoom.mp4) |
+| Demo video | [Pantry App Walkthrough](pantrymatchwalkthru.mp4) |
 | Demo login | `demo@pantrymatch.app` / `demo1234` |
 
 The live app runs on Render's free tier. If it has been idle, the first page load can take 30 to 60 seconds while the server wakes up.
