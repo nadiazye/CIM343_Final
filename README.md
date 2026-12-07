@@ -211,6 +211,6 @@ Possible next steps: import recipes from an API such as TheMealDB, add ingredien
 
 ## 8. Demo Video
 
-[**Watch the demo video: zoom.mp4**](zoom.mp4)
+[**Watch the demo video: Pantry Match Walkthrough**](pantrymatchwalkthru.mp4)
 
 The video walks through the idea, the main pages, the ranking logic, and the design choices.
