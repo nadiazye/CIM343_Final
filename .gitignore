@@ -1,0 +1,4 @@
+node_modules
+pantry.db
+pantry.db-*
+.env
