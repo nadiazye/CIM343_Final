@@ -8,14 +8,15 @@ const { db, normalize, getOrCreateIngredient, matchRecipes } = require('./db');
 const app = express();
 
 // ---------- Handlebars ----------
-app.engine('handlebars', engine({
+app.engine('hbs', engine({
+  extname: '.hbs',
   defaultLayout: 'main',
   helpers: {
     // Safe JSON for inline <script> data (escapes "<" so "</script>" cannot break out)
     json: (v) => JSON.stringify(v).replace(/</g, '\\u003c'),
   },
 }));
-app.set('view engine', 'handlebars');
+app.set('view engine', 'hbs');
 app.set('views', path.join(__dirname, 'views'));
 app.set('trust proxy', 1); // Render terminates HTTPS in front of the app
 
