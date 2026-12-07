@@ -76,7 +76,6 @@ function getOrCreateIngredient(name) {
   return Number(info.lastInsertRowid);
 }
 
-// Seed recipes (safe to run on every start)
 const insertRecipe = db.prepare(`INSERT OR IGNORE INTO recipes
   (title, cuisine, cook_time_minutes, servings, calories, protein, instructions)
   VALUES (?, ?, ?, ?, ?, ?, ?)`);
@@ -89,7 +88,6 @@ db.transaction(() => {
   }
 })();
 
-// Demo account so the app is never empty (Render's free disk resets on restart)
 const DEMO_EMAIL = 'demo@pantrymatch.app';
 if (!db.prepare('SELECT 1 FROM users WHERE email = ?').get(DEMO_EMAIL)) {
   const uid = Number(db.prepare('INSERT INTO users (email, password_hash) VALUES (?, ?)')
@@ -105,9 +103,6 @@ if (!db.prepare('SELECT 1 FROM users WHERE email = ?').get(DEMO_EMAIL)) {
   }
 }
 
-// Ranking query: percent of a recipe's ingredients the user already has.
-// Staples (salt, oil, water...) always count as owned. Ties favor recipes that
-// use ingredients about to expire.
 const MATCH_SQL = `
 SELECT r.id, r.title, r.cuisine, r.cook_time_minutes, r.calories,
        COUNT(*) AS total,

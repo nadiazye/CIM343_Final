@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,6 +8,7 @@
   <title>{{title}} | Pantry Match</title>
   <link rel="stylesheet" href="/style.css">
 </head>
+
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
@@ -24,10 +26,13 @@
     {{/if}}
   </nav>
 </header>
+
 <main id="main">
   {{#if flash}}<p class="flash" role="status">{{flash}}</p>{{/if}}
   {{{body}}}
 </main>
+
 <footer class="site"><p class="meta">Pantry Match, CIM 343 final project. Nutrition values are approximate.</p></footer>
+
 </body>
 </html>

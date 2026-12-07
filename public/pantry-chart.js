@@ -1,5 +1,3 @@
-// Draws the "pantry by category" doughnut. Data arrives through data-* attributes
-// on this script tag, so the template needs no inline JavaScript.
 (function () {
     var tag = document.currentScript;
     var labels = JSON.parse(tag.dataset.labels);

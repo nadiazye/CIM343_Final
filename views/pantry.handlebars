@@ -14,6 +14,7 @@
     <label>Expires <input type="date" name="expires_on"></label>
     <button>Add to pantry</button>
   </form>
+
   <datalist id="ingredient-list">{{#each suggestions}}<option value="{{name}}">{{/each}}</datalist>
 </section>
 
@@ -25,6 +26,7 @@
       <canvas id="cat-chart" role="img" aria-label="Pantry items by category"></canvas>
       <figcaption class="meta">Items by category</figcaption>
     </figure>
+    
     <ul class="plain card">
       {{#each items}}
       <li>

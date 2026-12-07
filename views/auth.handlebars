@@ -1,10 +1,13 @@
 <section class="auth card" aria-labelledby="auth-title">
+
   <h1 id="auth-title">{{#if isRegister}}Create your account{{else}}Log in{{/if}}</h1>
+
   <form method="post" action="{{#if isRegister}}/register{{else}}/login{{/if}}" class="stack">
     <label>Email <input type="email" name="email" autocomplete="email" required autofocus></label>
     <label>Password <input type="password" name="password" minlength="6" autocomplete="{{#if isRegister}}new-password{{else}}current-password{{/if}}" required></label>
     <button>{{#if isRegister}}Create account{{else}}Log in{{/if}}</button>
   </form>
+  
   <p class="meta">
     {{#if isRegister}}Have an account? <a href="/login">Log in</a>{{else}}New here? <a href="/register">Create an account</a>{{/if}}
   </p>

@@ -11,7 +11,7 @@ const app = express();
 app.engine('handlebars', engine({
   defaultLayout: 'main',
   helpers: {
-    // Safe JSON for inline <script> data (escapes "<" so "</script>" cannot break out)
+    // Safe JSON 
     json: (v) => JSON.stringify(v).replace(/</g, '\\u003c'),
   },
 }));
