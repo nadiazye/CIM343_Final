@@ -1,0 +1,53 @@
+<h1>My pantry</h1>
+<section aria-label="Pantry summary" class="stats">
+  <p class="stat"><strong>{{itemCount}}</strong><span>items</span></p>
+  <p class="stat"><strong>{{ready}}</strong><span>recipes ready to cook</span></p>
+  <p class="stat {{#if expiring}}warn{{/if}}"><strong>{{expiring}}</strong><span>expiring in 3 days</span></p>
+  <p class="stat"><strong>{{cooked}}</strong><span>meals cooked</span></p>
+</section>
+
+<section aria-labelledby="add-title">
+  <h2 id="add-title">Add an ingredient</h2>
+  <form method="post" action="/pantry" class="inline">
+    <label>Ingredient <input name="name" list="ingredient-list" required></label>
+    <label>Quantity <input name="quantity" placeholder="e.g. 2 cups"></label>
+    <label>Expires <input type="date" name="expires_on"></label>
+    <button>Add to pantry</button>
+  </form>
+  <datalist id="ingredient-list">{{#each suggestions}}<option value="{{name}}">{{/each}}</datalist>
+</section>
+
+{{#if hasItems}}
+<section aria-labelledby="stuff-title">
+  <h2 id="stuff-title">What you have</h2>
+  <div class="split">
+    <figure class="chartbox">
+      <canvas id="cat-chart" role="img" aria-label="Pantry items by category"></canvas>
+      <figcaption class="meta">Items by category</figcaption>
+    </figure>
+    <ul class="plain card">
+      {{#each items}}
+      <li>
+        <div class="row">
+          <span><strong>{{name}}</strong>
+            <span class="meta">{{category}}{{#if expires_on}} · expires {{expires_on}}{{/if}}</span>
+            {{#if expiring}}<span class="badge warn">Use soon</span>{{/if}}</span>
+          <form method="post" action="/pantry/{{id}}/delete"><button class="link" aria-label="Remove {{name}}">Remove</button></form>
+        </div>
+        <form method="post" action="/pantry/{{id}}/quantity" class="inline small">
+          <label>Quantity <input name="quantity" value="{{quantity}}" placeholder="add amount"></label>
+          <button class="ghost">Save</button>
+        </form>
+      </li>
+      {{/each}}
+    </ul>
+  </div>
+</section>
+<p><a class="btn" href="/recipes">See what you can cook</a></p>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="/pantry-chart.js" defer
+  data-labels="{{json chartLabels}}" data-values="{{json chartValues}}"></script>
+{{else}}
+<p class="meta">Your pantry is empty. Add the ingredients you have, then check the recipes page for matches.</p>
+{{/if}}

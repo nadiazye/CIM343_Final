@@ -1,0 +1,29 @@
+<h1>{{heading}}</h1>
+
+{{#if hasRecipes}}
+<section aria-labelledby="tier-title">
+  <h2 id="tier-title" class="sr">Match summary</h2>
+  <div class="tiers" role="img" aria-label="{{tiers.ready}} ready to cook, {{tiers.close}} missing one or two ingredients, {{tiers.far}} missing three or more">
+    <span class="t-ready" style="flex:{{tiers.ready}}"></span>
+    <span class="t-close" style="flex:{{tiers.close}}"></span>
+    <span class="t-far" style="flex:{{tiers.far}}"></span>
+  </div>
+  <p class="meta"><strong>{{tiers.ready}}</strong> ready to cook · <strong>{{tiers.close}}</strong> missing 1 or 2 · <strong>{{tiers.far}}</strong> need a shopping trip</p>
+</section>
+{{/if}}
+
+<form method="get" action="/recipes" class="inline">
+  {{#if f.fav}}<input type="hidden" name="fav" value="1">{{/if}}
+  <label>Search <input name="q" value="{{f.q}}" placeholder="Recipe name"></label>
+  <label>Cuisine
+    <select name="cuisine"><option value="">Any</option>
+      {{#each cuisines}}<option {{#if selected}}selected{{/if}}>{{name}}</option>{{/each}}
+    </select></label>
+  <label>Max minutes <input type="number" name="max_time" min="1" value="{{f.maxTime}}" class="narrow"></label>
+  <button>Filter</button>
+</form>
+
+<section aria-label="Recipe results" class="grid">
+  {{#each recipes}}{{> recipeCard}}{{/each}}
+</section>
+{{#unless hasRecipes}}<p class="meta">No recipes match these filters.</p>{{/unless}}

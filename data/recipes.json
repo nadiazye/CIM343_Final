@@ -1,0 +1,410 @@
+{
+    "recipes": [
+     {
+      "title": "Spaghetti Pomodoro",
+      "cuisine": "Italian",
+      "minutes": 25,
+      "servings": 2,
+      "calories": 520,
+      "protein": 16,
+      "steps": "Boil pasta. Saute garlic in olive oil, add tomato sauce and simmer 10 minutes. Toss with pasta, top with basil and parmesan.",
+      "ingredients": [
+       "pasta",
+       "tomato sauce",
+       "garlic",
+       "olive oil",
+       "basil",
+       "parmesan",
+       "salt"
+      ]
+     },
+     {
+      "title": "Chicken Fried Rice",
+      "cuisine": "Chinese",
+      "minutes": 20,
+      "servings": 3,
+      "calories": 480,
+      "protein": 28,
+      "steps": "Scramble eggs and set aside. Stir-fry chicken, carrot, and onion. Add cooked rice, soy sauce, and eggs. Toss until hot.",
+      "ingredients": [
+       "chicken breast",
+       "rice",
+       "eggs",
+       "soy sauce",
+       "carrot",
+       "onion",
+       "vegetable oil"
+      ]
+     },
+     {
+      "title": "Black Bean Tacos",
+      "cuisine": "Mexican",
+      "minutes": 15,
+      "servings": 2,
+      "calories": 430,
+      "protein": 15,
+      "steps": "Warm beans with cumin and chili powder. Fill tortillas with beans, avocado, tomato, and cilantro.",
+      "ingredients": [
+       "tortilla",
+       "black beans",
+       "avocado",
+       "tomato",
+       "cilantro",
+       "cumin",
+       "chili powder"
+      ]
+     },
+     {
+      "title": "Veggie Omelet",
+      "cuisine": "French",
+      "minutes": 10,
+      "servings": 1,
+      "calories": 320,
+      "protein": 22,
+      "steps": "Whisk eggs with salt. Cook bell pepper, onion, and spinach in butter, add eggs, top with cheese, and fold.",
+      "ingredients": [
+       "eggs",
+       "bell pepper",
+       "onion",
+       "spinach",
+       "cheddar cheese",
+       "butter",
+       "salt"
+      ]
+     },
+     {
+      "title": "Garlic Butter Shrimp",
+      "cuisine": "American",
+      "minutes": 12,
+      "servings": 2,
+      "calories": 280,
+      "protein": 26,
+      "steps": "Melt butter, saute garlic, add shrimp for 2 minutes per side. Finish with lemon juice.",
+      "ingredients": [
+       "shrimp",
+       "butter",
+       "garlic",
+       "lemon",
+       "salt",
+       "pepper"
+      ]
+     },
+     {
+      "title": "Chickpea Curry",
+      "cuisine": "Indian",
+      "minutes": 30,
+      "servings": 3,
+      "calories": 410,
+      "protein": 14,
+      "steps": "Cook onion and garlic, stir in curry powder, tomato sauce, and coconut milk. Add chickpeas and simmer 15 minutes. Serve over rice.",
+      "ingredients": [
+       "chickpeas",
+       "onion",
+       "garlic",
+       "curry powder",
+       "tomato sauce",
+       "coconut milk",
+       "rice"
+      ]
+     },
+     {
+      "title": "Cheesy Mashed Potatoes",
+      "cuisine": "American",
+      "minutes": 30,
+      "servings": 4,
+      "calories": 290,
+      "protein": 8,
+      "steps": "Boil potatoes until tender. Mash with butter, milk, and cheddar. Season with salt and pepper.",
+      "ingredients": [
+       "potato",
+       "butter",
+       "milk",
+       "cheddar cheese",
+       "salt",
+       "pepper"
+      ]
+     },
+     {
+      "title": "Caprese Sandwich",
+      "cuisine": "Italian",
+      "minutes": 5,
+      "servings": 1,
+      "calories": 380,
+      "protein": 17,
+      "steps": "Layer mozzarella, tomato, and basil on bread. Drizzle with olive oil.",
+      "ingredients": [
+       "bread",
+       "mozzarella",
+       "tomato",
+       "basil",
+       "olive oil"
+      ]
+     },
+     {
+      "title": "Pancakes",
+      "cuisine": "American",
+      "minutes": 20,
+      "servings": 3,
+      "calories": 350,
+      "protein": 9,
+      "steps": "Mix flour, sugar, baking powder, and salt. Whisk in milk, egg, and melted butter. Cook on a hot buttered pan.",
+      "ingredients": [
+       "flour",
+       "sugar",
+       "baking powder",
+       "milk",
+       "eggs",
+       "butter",
+       "salt"
+      ]
+     },
+     {
+      "title": "Beef and Broccoli",
+      "cuisine": "Chinese",
+      "minutes": 25,
+      "servings": 3,
+      "calories": 470,
+      "protein": 30,
+      "steps": "Brown beef, add broccoli and garlic, then a sauce of soy sauce, honey, and water. Serve over rice.",
+      "ingredients": [
+       "ground beef",
+       "broccoli",
+       "garlic",
+       "soy sauce",
+       "honey",
+       "rice",
+       "water"
+      ]
+     },
+     {
+      "title": "Tofu Stir Fry",
+      "cuisine": "Chinese",
+      "minutes": 20,
+      "servings": 2,
+      "calories": 360,
+      "protein": 18,
+      "steps": "Pan-fry tofu until golden. Add bell pepper, broccoli, and soy sauce. Serve over rice.",
+      "ingredients": [
+       "tofu",
+       "bell pepper",
+       "broccoli",
+       "soy sauce",
+       "rice",
+       "vegetable oil"
+      ]
+     },
+     {
+      "title": "Overnight Oats",
+      "cuisine": "American",
+      "minutes": 5,
+      "servings": 1,
+      "calories": 340,
+      "protein": 14,
+      "steps": "Stir oats, milk, yogurt, and honey together. Refrigerate overnight.",
+      "ingredients": [
+       "oats",
+       "milk",
+       "yogurt",
+       "honey",
+       "vanilla"
+      ]
+     },
+     {
+      "title": "Lemon Garlic Chicken",
+      "cuisine": "Mediterranean",
+      "minutes": 35,
+      "servings": 2,
+      "calories": 330,
+      "protein": 38,
+      "steps": "Season chicken, sear in olive oil, add garlic and lemon, and bake at 200C for 20 minutes.",
+      "ingredients": [
+       "chicken breast",
+       "lemon",
+       "garlic",
+       "olive oil",
+       "salt",
+       "pepper"
+      ]
+     },
+     {
+      "title": "Spinach Mac and Cheese",
+      "cuisine": "American",
+      "minutes": 25,
+      "servings": 4,
+      "calories": 450,
+      "protein": 17,
+      "steps": "Cook pasta. Make a sauce from butter, flour, milk, and cheddar. Fold in spinach and pasta.",
+      "ingredients": [
+       "pasta",
+       "butter",
+       "flour",
+       "milk",
+       "cheddar cheese",
+       "spinach",
+       "salt"
+      ]
+     },
+     {
+      "title": "Bacon and Egg Breakfast Burrito",
+      "cuisine": "Mexican",
+      "minutes": 15,
+      "servings": 1,
+      "calories": 520,
+      "protein": 25,
+      "steps": "Cook bacon, scramble eggs, and wrap both in a tortilla with cheddar.",
+      "ingredients": [
+       "bacon",
+       "eggs",
+       "tortilla",
+       "cheddar cheese"
+      ]
+     },
+     {
+      "title": "Bowl of Cereal with Milk",
+      "cuisine": "American",
+      "minutes": 2,
+      "servings": 1,
+      "calories": 250,
+      "protein": 9,
+      "steps": "Pour cereal into a bowl. Add cold milk and eat right away.",
+      "ingredients": [
+       "cereal",
+       "milk"
+      ]
+     },
+     {
+      "title": "Rice and Eggs",
+      "cuisine": "Asian",
+      "minutes": 10,
+      "servings": 1,
+      "calories": 400,
+      "protein": 16,
+      "steps": "Cook rice. Fry an egg in oil until the edges crisp. Serve the egg over the rice with salt.",
+      "ingredients": [
+       "rice",
+       "eggs",
+       "vegetable oil",
+       "salt"
+      ]
+     },
+     {
+      "title": "Scrambled Eggs on Toast",
+      "cuisine": "American",
+      "minutes": 8,
+      "servings": 1,
+      "calories": 310,
+      "protein": 18,
+      "steps": "Toast the bread and butter it. Scramble eggs with salt in a pan and pile on top.",
+      "ingredients": [
+       "eggs",
+       "bread",
+       "butter",
+       "salt"
+      ]
+     },
+     {
+      "title": "French Toast",
+      "cuisine": "French",
+      "minutes": 12,
+      "servings": 2,
+      "calories": 380,
+      "protein": 14,
+      "steps": "Whisk eggs, milk, and sugar. Soak bread slices and fry in butter until golden on both sides.",
+      "ingredients": [
+       "bread",
+       "eggs",
+       "milk",
+       "sugar",
+       "butter"
+      ]
+     },
+     {
+      "title": "Cheese Quesadilla",
+      "cuisine": "Mexican",
+      "minutes": 8,
+      "servings": 1,
+      "calories": 420,
+      "protein": 18,
+      "steps": "Butter a pan, lay in a tortilla, cover half with cheddar, fold, and cook until crisp on both sides.",
+      "ingredients": [
+       "tortilla",
+       "cheddar cheese",
+       "butter"
+      ]
+     },
+     {
+      "title": "Breaded Chicken Sandwich",
+      "cuisine": "American",
+      "minutes": 30,
+      "servings": 2,
+      "calories": 560,
+      "protein": 34,
+      "steps": "Coat chicken in flour, dip in beaten egg, season with salt, and fry in oil until cooked through. Serve on bread.",
+      "ingredients": [
+       "bread",
+       "chicken breast",
+       "eggs",
+       "flour",
+       "vegetable oil",
+       "salt"
+      ]
+     }
+    ],
+    "categories": {
+     "chicken breast": "protein",
+     "ground beef": "protein",
+     "eggs": "protein",
+     "bacon": "protein",
+     "shrimp": "protein",
+     "tofu": "protein",
+     "black beans": "protein",
+     "chickpeas": "protein",
+     "milk": "dairy",
+     "butter": "dairy",
+     "cheddar cheese": "dairy",
+     "parmesan": "dairy",
+     "mozzarella": "dairy",
+     "yogurt": "dairy",
+     "tomato": "produce",
+     "onion": "produce",
+     "garlic": "produce",
+     "spinach": "produce",
+     "bell pepper": "produce",
+     "potato": "produce",
+     "carrot": "produce",
+     "lemon": "produce",
+     "avocado": "produce",
+     "broccoli": "produce",
+     "basil": "produce",
+     "cilantro": "produce",
+     "rice": "grains",
+     "pasta": "grains",
+     "bread": "grains",
+     "flour": "grains",
+     "tortilla": "grains",
+     "oats": "grains",
+     "soy sauce": "pantry",
+     "sugar": "pantry",
+     "honey": "pantry",
+     "cumin": "pantry",
+     "chili powder": "pantry",
+     "curry powder": "pantry",
+     "coconut milk": "pantry",
+     "tomato sauce": "pantry",
+     "baking powder": "pantry",
+     "vanilla": "pantry",
+     "salt": "pantry",
+     "pepper": "pantry",
+     "water": "pantry",
+     "olive oil": "pantry",
+     "vegetable oil": "pantry",
+     "cereal": "grains"
+    },
+    "staples": [
+     "olive oil",
+     "pepper",
+     "salt",
+     "vegetable oil",
+     "water"
+    ]
+   }

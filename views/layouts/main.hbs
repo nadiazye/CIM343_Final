@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Pantry Match ranks recipes by the ingredients you already have.">
+  <title>{{title}} | Pantry Match</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <a class="brand" href="/">Pantry Match</a>
+  <nav aria-label="Main">
+    {{#if user}}
+      <a href="/pantry">My pantry</a>
+      <a href="/recipes">Recipes</a>
+      <a href="/recipes?fav=1">Favorites</a>
+      <a href="/shopping">Shopping list</a>
+      <form method="post" action="/logout"><button class="ghost">Log out</button></form>
+    {{else}}
+      <a href="/login">Log in</a>
+      <a href="/register">Create account</a>
+    {{/if}}
+  </nav>
+</header>
+<main id="main">
+  {{#if flash}}<p class="flash" role="status">{{flash}}</p>{{/if}}
+  {{{body}}}
+</main>
+<footer class="site"><p class="meta">Pantry Match, CIM 343 final project. Nutrition values are approximate.</p></footer>
+</body>
+</html>

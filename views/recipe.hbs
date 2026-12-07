@@ -1,0 +1,39 @@
+<p><a href="/recipes">Back to recipes</a></p>
+<article>
+  <h1>{{r.title}}</h1>
+  <p class="meta">{{r.cuisine}} · {{r.cook_time_minutes}} min · serves {{r.servings}}</p>
+  <div class="row start">
+    <form method="post" action="/recipes/{{r.id}}/favorite"><button class="ghost">{{#if isFav}}Remove from favorites{{else}}Save to favorites{{/if}}</button></form>
+    <form method="post" action="/recipes/{{r.id}}/cook"><button class="ghost">I cooked this{{#if timesCooked}} ({{timesCooked}}x so far){{/if}}</button></form>
+    {{#if anyMissing}}
+    <form method="post" action="/shopping/add/{{r.id}}"><button>Add missing to shopping list</button></form>
+    {{/if}}
+  </div>
+
+  <section class="card" aria-labelledby="ing-title">
+    <h2 id="ing-title">Ingredients</h2>
+    <ul class="plain">
+      {{#each ings}}
+      <li class="{{#if owned}}have{{else}}miss{{/if}}">{{name}}
+        {{#if is_staple}}<span class="meta">(staple)</span>
+        {{else if owned}}{{#if expiring}}<span class="badge warn">Use soon</span>{{/if}}
+        {{else}}<span class="meta">(missing)</span>{{/if}}
+      </li>
+      {{/each}}
+    </ul>
+  </section>
+
+  <section class="card" aria-labelledby="steps-title">
+    <h2 id="steps-title">Steps</h2>
+    <ol class="steps">{{#each steps}}<li>{{this}}</li>{{/each}}</ol>
+  </section>
+
+  <section class="card" aria-labelledby="nut-title">
+    <h2 id="nut-title">Nutrition per serving (approximate)</h2>
+    <dl class="nutrition">
+      <div><dt>Calories</dt><dd>{{r.calories}}</dd></div>
+      <div><dt>Protein</dt><dd>{{r.protein}} g</dd></div>
+      <div><dt>Serves</dt><dd>{{r.servings}}</dd></div>
+    </dl>
+  </section>
+</article>

@@ -1,0 +1,14 @@
+<h1>Shopping list</h1>
+{{#if hasItems}}
+<ul class="plain card">
+  {{#each items}}
+  <li class="row">
+    <span class="{{#if checked}}done{{/if}}">{{name}}</span>
+    <form method="post" action="/shopping/{{id}}/toggle"><button class="ghost">{{#if checked}}Undo{{else}}Got it{{/if}}</button></form>
+  </li>
+  {{/each}}
+</ul>
+<form method="post" action="/shopping/bought"><button>Move checked items to pantry</button></form>
+{{else}}
+<p class="meta">Your list is empty. Open a recipe and choose "Add missing to shopping list".</p>
+{{/if}}

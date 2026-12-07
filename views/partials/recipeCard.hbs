@@ -1,0 +1,12 @@
+<article class="card recipe-card">
+  <div class="ring" style="--p:{{pct}}" role="img" aria-label="{{pct}} percent match"><span>{{pct}}%</span></div>
+  <div>
+    <h3><a href="/recipes/{{id}}">{{title}}</a></h3>
+    <p class="meta">{{cuisine}} · {{cook_time_minutes}} min · {{calories}} cal</p>
+    <p>
+      {{#if ready}}<span class="badge good">Ready to cook</span>{{else}}<span class="badge">Need {{missing}} more</span>{{/if}}
+      {{#if expiring}}<span class="badge warn">Uses expiring item</span>{{/if}}
+      {{#if is_fav}}<span class="badge">Saved</span>{{/if}}
+    </p>
+  </div>
+</article>
